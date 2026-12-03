@@ -14,8 +14,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="CK.DB.Auth" Version="31.0.0-0.uc.4.ci.169" />
-    <PackageReference Include="CK.SqlServer.Dapper" Version="18.0.0-0.uc.4.ci.118" />
+    <PackageReference Include="CK.DB.Auth" Version="31.0.0-0.uc.4.ci.172" />
+    <PackageReference Include="CK.SqlServer.Dapper" Version="18.0.0-0.uc.4.ci.121" />
   </ItemGroup>
 
   <ItemGroup>
