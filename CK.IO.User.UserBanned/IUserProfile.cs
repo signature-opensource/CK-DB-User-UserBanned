@@ -9,7 +9,7 @@ namespace CK.IO.User.UserBanned;
 /// <c>CK.tUserBanned</c> through the workspace user list.
 /// </para>
 /// </summary>
-public interface IUserProfile : Actor.IUserProfile
+public partial interface IUserProfile : Actor.IUserProfile
 {
     /// <summary>
     /// Gets or sets whether a banishment is currently active for this user, that is whether now falls
