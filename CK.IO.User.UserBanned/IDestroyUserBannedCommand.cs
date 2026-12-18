@@ -11,7 +11,7 @@ namespace CK.IO.User.UserBanned;
 /// (a recent login), never reachable by a calling party alone.
 /// </para>
 /// </summary>
-public interface IDestroyUserBannedCommand : ICommand<ICrisBasicCommandResult>, ICommandAuthCritical
+public partial interface IDestroyUserBannedCommand : ICommand<ICrisBasicCommandResult>, ICommandAuthCritical
 {
     /// <summary>
     /// Gets or sets the identifier of the user to unban.
