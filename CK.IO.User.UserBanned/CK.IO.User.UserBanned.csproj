@@ -6,6 +6,6 @@
     <IsPackable>true</IsPackable>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="CK.IO.Actor" Version="3.0.1-0.configurator.1.ci.13" />
+    <PackageReference Include="CK.IO.Actor" Version="3.0.1-0.configurator.2" />
   </ItemGroup>
 </Project>
